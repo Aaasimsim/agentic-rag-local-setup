@@ -1,0 +1,15 @@
+# Streamlit UI
+streamlit>=1.30.0
+
+# Fast LLM (OpenAI)
+langchain-openai>=0.1.0
+openai>=1.0.0
+
+# Web Search
+tavily-python>=0.5.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Voice recognition
+SpeechRecognition>=3.10.0

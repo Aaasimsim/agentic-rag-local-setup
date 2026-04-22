@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langchain-openai
+langgraph
+chromadb
+tavily-python
+python-dotenv
+google-generativeai
+langchain-google-genai
+SpeechRecognition
+pydantic
+gpt4all
+langchain-community
+langchain-ollama
+
